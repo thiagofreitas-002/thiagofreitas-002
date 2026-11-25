@@ -57,7 +57,6 @@ Na visão geral abaixo você encontrará minha experiência de trabalho mais rec
 **Front-end Developer** \
 [**Onecommerce**](https://onecommerce.es/) • Contrato - 1 Ano e 8 Meses \
 Linguagens & Tecnologias: `Typescript`, `Javascript`, `React`, `Vue`, `CSS`, `SCSS`, `Quasar`, `Wordpress`, `Magento` \
-Projetos em destaque: [Master Regale](https://www.master-regale.de/), [Lin3s](https://lin3s.com/), [Floranet]()
 
 <br/>
 
@@ -66,7 +65,6 @@ Projetos em destaque: [Master Regale](https://www.master-regale.de/), [Lin3s](ht
 **Front-end Developer - Atual** \
 [**Avanz Tecnologia**](https://www.avanz.com.br/) • Contrato \
 Linguagens & Tecnologias: `Typescript`, `Javascript`, `React`, `React Native`, `Vue`, `Wordpress`, `CSS`, `SCSS`, `Drupal`\
-Projetos em destaque: [Senai/CE](https://senai-ce.org.br/), [Sesi/CE](https://www.sesi-ce.org.br/), [Nosso Mundo](https://web.nossomundoapp.com.br/), [Next Cargo](https://www.nextcargo.app/)
 
 ---
 
