@@ -1,77 +1,97 @@
-<img align='right' src="https://github-readme-stats.vercel.app/api?username=thiagofreitas-002&show_icons=true&title_color=783c00&text_color=af552e&icon_color=783c00&bg_color=f8efd4&cache_seconds=2300" alt="ilustração do status do github">
+<div align="center">
 
-### Olá, meu nome é Thiago!
+# Thiago Freitas
 
-<img src="https://img.shields.io/static/v1?label=Overview&message=Thiago&color=f8efd4&style=for-the-badge&logo=GitHub" alt="Static GitHub">
+**Desenvolvedor Front-end** · Ceará, Brasil
 
-<p>Trabalhando na Avanz Tecnologia<br/> Eu sou desenvolvedor Front-end</p>
+Interfaces acessíveis, performáticas e bem arquitetadas, com React, Next.js e TypeScript.
 
-<br/>
-<br/>
+<a href="mailto:thiagofreitas2909@gmail.com" title="Gmail"><img src="https://img.shields.io/badge/-Gmail-FF0000?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+<a href="https://www.linkedin.com/in/thiago-f-122a26220/" title="LinkedIn"><img src="https://img.shields.io/badge/-LinkedIn-0e76a8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://wa.me/5585997564932" title="WhatsApp"><img src="https://img.shields.io/badge/-WhatsApp-25d366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 
-<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" min-width="400px" max-width="400px" width="400px" align="left">
-
-<p align="right"> 
-  Meu nome é Thiago e sou <strong>Desenvolvedor Front-end</strong>.<br/> 
-  Atualmente, estou trabalhando na <strong>Avanz Tecnologia</strong>, onde me dedico a criar interfaces de usuário intuitivas e atraentes.
-</p>
-
-<p align="right">
-  🦄 Linguagens: <strong>Typescript</strong>, Javascript, HTML, CSS, <strong>SASS</strong>.
-</p>
-
-<p align="right">
-  💼 Ferramentas: <strong>Nextjs</strong>, <strong>React</strong>, React Native, Vue, <strong>Prettier</strong>, <strong>Eslint</strong>, <strong>Stylelint</strong>, <strong>Tanstack Query</strong>, <strong>Redux Toolkit Query</strong>, Axios, <strong>React Hook Form</strong>, <strong>Zod</strong>, Yup, <strong>Tailwind</strong>, <strong>Redux Toolkit</strong>, Zustand, <strong>Emotion</strong>, <strong>Styled Components</strong>, <strong>Mui Material</strong>, <strong>Mantine</strong>.
-</p>
-
-<p align="right">
-  💭 Conhecimento: <strong>Astro</strong>, <strong>Storybook</strong>, <strong>Arquitetura monorepo com Turborepo e bundling de packages com Rollup</strong>, TRPC, Graphql, Prisma, Better Auth, Tauri.
-</p>
-
-<p align="right">
-  📩 Caso queira me contactar acesse: ⤵️
-</p>
-
-<p align="right">
-  <a href="mailto:thiagofreitas2909@gmail.com" title="Gmail">
-  <img src="https://img.shields.io/badge/-Gmail-FF0000?style=flat-square&labelColor=FF0000&logo=gmail&logoColor=white&link=LINK-DO-SEU-GMAIL" alt="Gmail"/></a>
-  <a href="https://www.linkedin.com/in/thiago-f-122a26220/" title="LinkedIn">
-  <img src="https://img.shields.io/badge/-Linkedin-0e76a8?style=flat-square&logo=Linkedin&logoColor=white&link=LINK-DO-SEU-LINKEDIN" alt="LinkedIn"/></a>
-  <a href="https://wa.me/5585997564932" title="WhatsApp">
-  <img src="https://img.shields.io/badge/-WhatsApp-25d366?style=flat-square&labelColor=25d366&logo=whatsapp&logoColor=white&link=API-DO-SEU-WHATSAPP" alt="WhatsApp"/></a>
-</p>
-
-<br/>
-<br/>
+</div>
 
 ---
 
-### Experiência de trabalho
+## Sobre mim
 
-Na visão geral abaixo você encontrará minha experiência de trabalho mais recente:
+Sou desenvolvedor Front-end e atualmente atuo na [Avanz Tecnologia](https://www.avanz.com.br/), criando interfaces intuitivas e consistentes. Gosto de organizar projetos em monorepo, padronizar tooling (lint, formatação, testes) e automatizar o que for repetitivo.
 
-[<img align="left" height="94px" width="94px" alt="Rocketseat" src="https://files.catbox.moe/8f7b74.svg"/>](https://www.avanz.com.br/)
+Fora do trabalho, mantenho meu próprio ambiente de desenvolvimento e infraestrutura em **NixOS**, com tudo declarativo e reproduzível.
 
-<br/>
+## Stack
 
-**Front-end Developer** \
-[**Onecommerce**](https://onecommerce.es/) • Contrato - 1 Ano e 8 Meses \
-Linguagens & Tecnologias: `Typescript`, `Javascript`, `React`, `Vue`, `CSS`, `SCSS`, `Quasar`, `Wordpress`, `Magento` \
+**Linguagens**
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Sass](https://img.shields.io/badge/-Sass-CC6699?style=flat-square&logo=sass&logoColor=white)
+![Nix](https://img.shields.io/badge/-Nix-5277C3?style=flat-square&logo=nixos&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-<br/>
+**Frameworks e bibliotecas**
+![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/-React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vue](https://img.shields.io/badge/-Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Astro](https://img.shields.io/badge/-Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
 
-[<img align="left" height="94px" width="94px" alt="Rocketseat" src="https://www.avanz.com.br/themes/custom/default/logo.svg"/>](https://www.avanz.com.br/)
+**UI e estilos**
+![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Mantine](https://img.shields.io/badge/-Mantine-339AF0?style=flat-square&logo=mantine&logoColor=white)
+![MUI](https://img.shields.io/badge/-MUI-007FFF?style=flat-square&logo=mui&logoColor=white)
+![Emotion](https://img.shields.io/badge/-Emotion-D26AC2?style=flat-square)
+![Styled Components](https://img.shields.io/badge/-Styled%20Components-DB7093?style=flat-square&logo=styledcomponents&logoColor=white)
+![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white)
 
-**Front-end Developer - Atual** \
-[**Avanz Tecnologia**](https://www.avanz.com.br/) • Contrato \
-Linguagens & Tecnologias: `Typescript`, `Javascript`, `React`, `React Native`, `Vue`, `Wordpress`, `CSS`, `SCSS`, `Drupal`\
+**Dados e estado**
+![TanStack Query](https://img.shields.io/badge/-TanStack%20Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
+![Redux Toolkit](https://img.shields.io/badge/-Redux%20Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Zustand](https://img.shields.io/badge/-Zustand-433E38?style=flat-square)
+![React Hook Form](https://img.shields.io/badge/-React%20Hook%20Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white)
+![Zod](https://img.shields.io/badge/-Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
+![tRPC](https://img.shields.io/badge/-tRPC-2596BE?style=flat-square&logo=trpc&logoColor=white)
+![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+
+**Tooling e infraestrutura**
+![Turborepo](https://img.shields.io/badge/-Turborepo-EF4444?style=flat-square&logo=turborepo&logoColor=white)
+![Rollup](https://img.shields.io/badge/-Rollup-EC4A3F?style=flat-square&logo=rollupdotjs&logoColor=white)
+![ESLint](https://img.shields.io/badge/-ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white)
+![Prettier](https://img.shields.io/badge/-Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=black)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![NixOS](https://img.shields.io/badge/-NixOS-5277C3?style=flat-square&logo=nixos&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+**Também já explorei:** Tauri, Better Auth, Drupal, WordPress, Magento, Quasar.
+
+## Projetos pessoais
+
+A maioria dos meus repositórios é privada. Em resumo, o que venho construindo:
+
+- **Infraestrutura como código com NixOS**: configuração modular de sistema com flakes, profiles por máquina, segredos com sops e checks de CI que validam cada configuração.
+- **Homelab declarativo**: dezenas de serviços em containers (Docker via Arion), Traefik com sob demanda (Sablier), dados e backups padronizados e CI que constrói cada módulo.
+- **Servidores MCP próprios**: ferramentas que expõem fluxos do dia a dia (atualização de fontes e imagens, AniList, Suwayomi) para agentes de IA.
+- **Template de monorepo** com Turborepo, pacotes empacotados com Rollup e padrões de lint, formatação e tipagem compartilhados.
+- **Apps web em React/Next.js**, como um gerenciador de estoque para uso comercial e clones para estudo de interface e animações.
+
+Em público: [social-project](https://github.com/thiagofreitas-002/social-project) e [social-project-backend](https://github.com/thiagofreitas-002/social-project-backend).
+
+## Estatísticas
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=thiagofreitas-002&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="Estatísticas do GitHub" height="170"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=thiagofreitas-002&theme=dark&hide_border=true" alt="Sequência de contribuições" height="170"/>
+
+</div>
 
 ---
 
-### Estatísticas do GitHub
+<div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=thiagofreitas-002&theme=dark&hide_border=false" alt="Github Stats">
+Vamos conversar? Me chame pelos links acima. ⭐ Se algum repositório público ajudou você, deixe uma estrela.
 
----
-
-⭐️ Deixe uma estrela nos meus repositórios favoritos se você gostou do meu trabalho!
+</div>
