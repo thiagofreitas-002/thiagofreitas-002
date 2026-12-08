@@ -2,8 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:3178c6&height=140&section=header&text=Thiago%20Freitas&fontColor=ffffff&fontSize=44&fontAlignY=40" alt="Thiago Freitas"/>
 
-# Thiago Freitas
-
 **Desenvolvedor Front-end** · Ceará, Brasil
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1500&color=3178C6&center=true&vCenter=true&width=520&lines=Front-end+Developer;React+%C2%B7+Next.js+%C2%B7+TypeScript;Monorepos+com+Turborepo;NixOS+e+homelab+declarativo" alt="Texto animado com minhas especialidades"/>
