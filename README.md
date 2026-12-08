@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:3178c6&height=140&section=header&text=Thiago%20Freitas&fontColor=ffffff&fontSize=44&fontAlignY=40" alt="Thiago Freitas"/>
+
 # Thiago Freitas
 
 **Desenvolvedor Front-end** · Ceará, Brasil
@@ -11,6 +13,14 @@ Interfaces acessíveis, performáticas e bem arquitetadas, com React, Next.js e 
 <a href="https://wa.me/5585997564932" title="WhatsApp"><img src="https://img.shields.io/badge/-WhatsApp-25d366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 
 </div>
+
+<p align="center">
+  <a href="#sobre-mim">Sobre</a> ·
+  <a href="#stack">Stack</a> ·
+  <a href="#projetos-pessoais">Projetos</a> ·
+  <a href="#meu-bonsai">Bonsai</a> ·
+  <a href="#estatísticas">Estatísticas</a>
+</p>
 
 ---
 
@@ -78,6 +88,14 @@ A maioria dos meus repositórios é privada. Em resumo, o que venho construindo:
 - **Apps web em React/Next.js**, como um gerenciador de estoque para uso comercial e clones para estudo de interface e animações.
 
 Em público: [social-project](https://github.com/thiagofreitas-002/social-project) e [social-project-backend](https://github.com/thiagofreitas-002/social-project-backend).
+
+## Meu bonsai
+
+Uma árvore em pixel art gerada pelo meu histórico de commits ([git-bonsai](https://github.com/marketplace/actions/git-bonsai)). Ela cresce todo dia com as contribuições e muda com as estações.
+
+<p align="center">
+  <img src="output/bonsai-growth.gif" width="300" alt="Bonsai em pixel art gerado a partir do meu histórico no GitHub"/>
+</p>
 
 ## Estatísticas
 
