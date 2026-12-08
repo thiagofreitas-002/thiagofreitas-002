@@ -50,7 +50,7 @@ Fora do trabalho, mantenho meu próprio ambiente de desenvolvimento e infraestru
 
 **UI e estilos**
 ![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Mantine](https://img.shields.io/badge/-Mantine-339AF0?style=flat-square&logo=mantine&logoColor=white)
+![Mantine](https://img.shields.io/badge/-Mantine-339AF0?style=flat-square)
 ![MUI](https://img.shields.io/badge/-MUI-007FFF?style=flat-square&logo=mui&logoColor=white)
 ![Emotion](https://img.shields.io/badge/-Emotion-D26AC2?style=flat-square)
 ![Styled Components](https://img.shields.io/badge/-Styled%20Components-DB7093?style=flat-square&logo=styledcomponents&logoColor=white)
@@ -62,13 +62,13 @@ Fora do trabalho, mantenho meu próprio ambiente de desenvolvimento e infraestru
 ![Zustand](https://img.shields.io/badge/-Zustand-433E38?style=flat-square)
 ![React Hook Form](https://img.shields.io/badge/-React%20Hook%20Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white)
 ![Zod](https://img.shields.io/badge/-Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
-![tRPC](https://img.shields.io/badge/-tRPC-2596BE?style=flat-square&logo=trpc&logoColor=white)
+![tRPC](https://img.shields.io/badge/-tRPC-2596BE?style=flat-square)
 ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 
 **Tooling e infraestrutura**
 ![Turborepo](https://img.shields.io/badge/-Turborepo-EF4444?style=flat-square&logo=turborepo&logoColor=white)
-![Rollup](https://img.shields.io/badge/-Rollup-EC4A3F?style=flat-square&logo=rollupdotjs&logoColor=white)
+![Rollup](https://img.shields.io/badge/-Rollup-EC4A3F?style=flat-square)
 ![ESLint](https://img.shields.io/badge/-ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white)
 ![Prettier](https://img.shields.io/badge/-Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=black)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -101,8 +101,8 @@ Uma árvore em pixel art gerada pelo meu histórico de commits ([git-bonsai](htt
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=thiagofreitas-002&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="Estatísticas do GitHub" height="170"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=thiagofreitas-002&theme=dark&hide_border=true" alt="Sequência de contribuições" height="170"/>
+<img src="https://github-readme-stats-fast.vercel.app/api?username=thiagofreitas-002&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="Estatísticas do GitHub" height="170"/>
+<img src="https://streak-stats.demolab.com/?user=thiagofreitas-002&theme=dark&hide_border=true" alt="Sequência de contribuições" height="170"/>
 
 </div>
 
