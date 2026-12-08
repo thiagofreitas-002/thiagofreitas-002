@@ -6,6 +6,8 @@
 
 **Desenvolvedor Front-end** · Ceará, Brasil
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1500&color=3178C6&center=true&vCenter=true&width=520&lines=Front-end+Developer;React+%C2%B7+Next.js+%C2%B7+TypeScript;Monorepos+com+Turborepo;NixOS+e+homelab+declarativo" alt="Texto animado com minhas especialidades"/>
+
 Interfaces acessíveis, performáticas e bem arquitetadas, com React, Next.js e TypeScript.
 
 <a href="mailto:thiagofreitas2909@gmail.com" title="Gmail"><img src="https://img.shields.io/badge/-Gmail-FF0000?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
@@ -28,7 +30,7 @@ Interfaces acessíveis, performáticas e bem arquitetadas, com React, Next.js e 
 
 Sou desenvolvedor Front-end e atualmente atuo na [Avanz Tecnologia](https://www.avanz.com.br/), criando interfaces intuitivas e consistentes. Gosto de organizar projetos em monorepo, padronizar tooling (lint, formatação, testes) e automatizar o que for repetitivo.
 
-Fora do trabalho, mantenho meu próprio ambiente de desenvolvimento e infraestrutura em **NixOS**, com tudo declarativo e reproduzível.
+Fora do trabalho, curto animes, mangás, jogos e hardware, e mantenho meu próprio ambiente de desenvolvimento e infraestrutura em **NixOS**, com tudo declarativo e reproduzível.
 
 ## Stack
 
@@ -103,6 +105,7 @@ Uma árvore em pixel art gerada pelo meu histórico de commits ([git-bonsai](htt
 
 <img src="https://github-readme-stats-fast.vercel.app/api?username=thiagofreitas-002&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="Estatísticas do GitHub" height="170"/>
 <img src="https://streak-stats.demolab.com/?user=thiagofreitas-002&theme=dark&hide_border=true" alt="Sequência de contribuições" height="170"/>
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=thiagofreitas-002&layout=compact&theme=dark&hide_border=true&langs_count=8" alt="Linguagens mais usadas" height="170"/>
 
 </div>
 
