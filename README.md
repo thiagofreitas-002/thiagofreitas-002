@@ -64,7 +64,6 @@ Fora do trabalho, curto animes, mangás, jogos e hardware, e mantenho meu própr
 ![Zustand](https://img.shields.io/badge/-Zustand-433E38?style=flat-square)
 ![React Hook Form](https://img.shields.io/badge/-React%20Hook%20Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white)
 ![Zod](https://img.shields.io/badge/-Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
-![tRPC](https://img.shields.io/badge/-tRPC-2596BE?style=flat-square)
 ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 
